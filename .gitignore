@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Veri setleri
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Model dosyalari
+*.pt
+*.pth
+*.onnx
+
+# Deney ciktilari
+runs/
