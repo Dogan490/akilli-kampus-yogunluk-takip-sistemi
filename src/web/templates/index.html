@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Akıllı Kampüs Yoğunluk Takip Sistemi</title>
+
+    <!-- CSS dosyasi -->
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Akıllı Kampüs Yoğunluk Takip Sistemi</h1>
+      <p>Kampüs alanlarının yoğunluk takibi</p>
+    </header>
+
+    <main>
+      <!-- Kampus alanlari -->
+      <section>
+        <h2>Kampüs Alanları</h2>
+
+        <div id="alanlar-listesi">Alanlar yükleniyor...</div>
+      </section>
+
+      <!-- Guncel yogunluk -->
+      <section>
+        <h2>Güncel Yoğunluk</h2>
+
+        <div class="alan-secim">
+          <label for="alan-sec">Kampüs Alanı Seç:</label>
+
+          <select id="alan-sec">
+            <option value="">Alanlar yükleniyor...</option>
+          </select>
+        </div>
+
+        <div class="bilgi-kartlari">
+          <div class="bilgi-karti">
+            <h3>Kişi Sayısı</h3>
+            <p id="kisi-sayisi">-</p>
+          </div>
+
+          <div class="bilgi-karti">
+            <h3>Doluluk Oranı</h3>
+            <p id="doluluk-orani">-%</p>
+          </div>
+
+          <div class="bilgi-karti">
+            <h3>Yoğunluk Seviyesi</h3>
+            <p id="yogunluk-seviyesi">-</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Yogunluk gecmisi -->
+      <section>
+        <h2>Yogunluk Gecmisi</h2>
+
+        <button id="csv-indir" type="button">CSV Raporunu indir</button>
+
+        <div id="yogunluk-gecmisi">Geçmiş kayıtlar yükleniyor...</div>
+      </section>
+
+      <!-- Yogunluk grafigi -->
+      <section>
+        <h2>Yoğunluk Değişim Grafiği</h2>
+
+        <div class="grafik-alani">
+          <canvas id="yogunluk-grafigi"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <!-- Chart.js kutuphanesi -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JavaScript dosyasi -->
+    <script src="/static/script.js" defer></script>
+  </body>
+</html>

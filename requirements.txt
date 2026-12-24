@@ -1,5 +1,13 @@
-
-numpy
+﻿
+ultralytics
+torch==2.16.0
+torchvision==0.29.2
 opencv-python
+numpy
 matplotlib
-pillow
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+python-multipart
+python-dotenv
